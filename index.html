@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Личный кабинет</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="container" id="login-container">
+    <h1>Вход в систему</h1>
+    <input type="text" id="username" placeholder="Логин">
+    <input type="password" id="password" placeholder="Пароль">
+    <button id="login-btn">Войти</button>
+    <p id="error-msg"></p>
+  </div>
+
+  <div class="container hidden" id="dashboard">
+    <h1 id="welcome"></h1>
+    <p id="user-email"></p>
+    <button id="logout-btn">Выйти</button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
